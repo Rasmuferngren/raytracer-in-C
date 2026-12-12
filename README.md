@@ -21,7 +21,7 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [] Render objects in 3D with my own renderer
 - [] Introduce my own raytracer
 - [] improve performance of the program to the point that I can start to create my own physics engine
-
+- [] No code written by AI 
 
 ## Steps
 - [] Initialize the SDL library for this repo. 
