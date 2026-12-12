@@ -9,8 +9,8 @@ SRCS := $(wildcard $(SRC_DIR)/*.c)
 OBJS := $(patsubst $(SRC_DIR)/%.c,$(BUILD)/%.o,$(SRCS))
 DEPS := $(OBJS:.o=.d)
 
-CFLAGS  := -std=c11 -Wall -Wextra -O2 -I$(INC_DIR) $(shell sdl2-config --cflags) -MMD -MP
-LDLIBS  := $(shell sdl2-config --libs) -lm
+CFLAGS  := -std=c11 -Wall -Wextra -O2 -I$(INC_DIR) $(shell pkg-config --cflags sdl3) -MMD -MP
+LDLIBS  := $(shell pkg-config --libs sdl3) -lm
 
 all: $(TARGET)
 
