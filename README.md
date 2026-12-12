@@ -1,7 +1,29 @@
 # raytracer-in-C
-git
-fkdjskf 
-fdskjf
-fdsjk
-fdskjfds
-fdsjk
+
+## Introduction
+This project will attempt to create a simple raytracer written in the C language. The main tool to render the images and 
+creating the window will be SDL2. Previously, I have attempted to create a physics engine within SDL2. That project was
+left behind for a number of reasons. But for the last year or so have I developed tremendously as a programmer. A couple
+of weeks ago i decided to attemt to build a raytracer. I found a book/tutorial online by the name of "raytracing in one 
+weekend". When attempting to follow the book I felt as though I only got stuck on the unfimiliar syntax of Cpp. So I soon
+dropped the project. I still wanted to create a raytracer thought. This will therefore be my second attempt. 
+
+## Choosing a rendering library. (SDL2)
+There were some strong contenders for me. I initially wanted to use OpenGL. This option intrigued me immensly due to the 
+fact that I would get almost complete control of the preformance. Additionally, learning about the graphics pipeline
+sounded fun. It wasn't. So I steered away from that option. Instead I moved to Unity, which is written in C#. I have 
+watched a bunch of videos from Sebastian lang, who mainly writes in C#, due to only using the Unity game engine. 
+But the task of learning yet another language seemed daunting. So my final choise was SDL2. This is a simple and easy to
+use library with a bunch of room for me to build my own graphics renderer, without having to learn about the graphics
+pipeline and graphics code languages like GLSL, just beacuse i have to talk to the GPU.
+
+## Goals
+- [] Render objects in 3D with my own renderer
+- [] Introduce my own raytracer
+- [] improve performance of the program to the point that I can start to create my own physics engine
+
+
+## Steps
+- [] Initialize the SDL library for this repo. 
+- [] ...
+
