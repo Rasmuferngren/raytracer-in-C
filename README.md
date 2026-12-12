@@ -72,10 +72,6 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [ ] Tone mapping and HDR output
 - [ ] Optional: a microfacet/PBR material using PBRT as a guide
 
-
-
-
-
 ### File structure
 .
 ├── Makefile
@@ -89,4 +85,12 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 │   └── vec3.h
 ├── scenes
 └── src
+    ├── display.c
     └── main.c
+
+## Design descisions 
+
+- The vec3 library will have no C file, istead all function will be static inline. This should improve performance when
+doing arithmatic drastically. 
+
+- All SDL code should be placed inisde display.c
