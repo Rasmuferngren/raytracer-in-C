@@ -26,7 +26,7 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 ## TODO 
 
 ### Setup
-- [ ] Project layout
+- [x] Project layout
 - [ ] Makefile and compilation
 - [ ] Link SDL2 + window open
 - [ ] Create a gradient of colors in SDL2 window
