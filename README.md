@@ -27,8 +27,8 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 
 ### Setup
 - [x] Project layout
-- [ ] Makefile and compilation
-- [ ] Link SDL2 + window open
+- [x] Makefile and compilation
+- [x] Link SDL2 + window open
 - [ ] Create a gradient of colors in SDL2 window
 
 ### Math foundation 
