@@ -71,3 +71,22 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [ ] Importance sampling and PDFs (The Rest of Your Life)
 - [ ] Tone mapping and HDR output
 - [ ] Optional: a microfacet/PBR material using PBRT as a guide
+
+
+
+
+
+### File structure
+.
+├── Makefile
+├── README.md
+├── build
+├── include
+│   ├── display.h
+│   ├── ray.h
+│   ├── renderer.h
+│   ├── scene.h
+│   └── vec3.h
+├── scenes
+└── src
+    └── main.c
