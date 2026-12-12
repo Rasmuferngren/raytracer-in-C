@@ -1,0 +1,27 @@
+# Build output
+build/
+*.o
+*.d
+
+# Rendered images
+*.ppm
+*.png
+!assets/**/*.png
+
+# Debugging / profiling
+core
+core.*
+vgcore.*
+gmon.out
+perf.data*
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/c_cpp_properties.json
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db

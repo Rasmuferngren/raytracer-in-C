@@ -26,9 +26,9 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 ## TODO 
 
 ### Setup
-- [ ] Project layout
-- [ ] Makefile and compilation
-- [ ] Link SDL2 + window open
+- [x] Project layout
+- [x] Makefile and compilation
+- [x] Link SDL2 + window open
 - [ ] Create a gradient of colors in SDL2 window
 
 ### Math foundation 
@@ -71,3 +71,26 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [ ] Importance sampling and PDFs (The Rest of Your Life)
 - [ ] Tone mapping and HDR output
 - [ ] Optional: a microfacet/PBR material using PBRT as a guide
+
+### File structure
+.
+├── Makefile
+├── README.md
+├── build
+├── include
+│   ├── display.h
+│   ├── ray.h
+│   ├── renderer.h
+│   ├── scene.h
+│   └── vec3.h
+├── scenes
+└── src
+    ├── display.c
+    └── main.c
+
+## Design descisions 
+
+- The vec3 library will have no C file, istead all function will be static inline. This should improve performance when
+doing arithmatic drastically. 
+
+- All SDL code should be placed inisde display.c
