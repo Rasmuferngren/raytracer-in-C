@@ -23,7 +23,51 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [ ] improve performance of the program to the point that I can start to create my own physics engine
 - [ ] No code written by AI 
 
-## Steps
-- [ ] Initialize the SDL library for this repo. 
-- [ ] ...
+## TODO 
 
+### Setup
+- [ ] Project layout
+- [ ] Makefile and compilation
+- [ ] Link SDL2 + window open
+- [ ] Create a gradient of colors in SDL2 window
+
+### Math foundation 
+- [ ] Build a vec3 library
+- [ ] Create a ray strct
+- [ ] Create a rayat() function
+
+### Raytracing in one weekend - steps
+- [ ] Camera shoots ray at all pixels
+- [ ] Ray-sphere intersections 
+- [ ] Hittable list for when we have many objects
+- [ ] Antialiasing with multiple samples per pixel
+- [ ] Diffuse matiral and gamma corrolation
+- [ ] Metal with fuzz 
+- [ ] Dielectic with Schlink approximation
+- [ ] Movable camera with FOV, look-at, and depth of field
+- [ ] Render a final "pretty" scene
+
+### Making it all interactive
+- [ ] Create progessiv rendering that accumulates an average
+- [ ] When the camera moves, reset the average and start anew
+- [ ] WASD Camera controls
+- [ ] FPS and sample counts
+
+### Optimizing
+- [ ] Multithreadin (SDL threads)
+- [ ] BVH Acceleration structure 
+- [ ] Profiling with gprof
+
+### Next week features
+- [ ] Planes, quads, and boxes
+- [ ] Textures: checker, image textures (stb_image), Perlin noise
+- [ ] Emissive materials and the Cornell box
+- [ ] Instancing with translate and rotate
+- [ ] Volumes (smoke and fog)
+
+### Going further
+- [ ] Triangle meshes and an OBJ loader
+- [ ] Scene file format so you don't recompile to change scenes
+- [ ] Importance sampling and PDFs (The Rest of Your Life)
+- [ ] Tone mapping and HDR output
+- [ ] Optional: a microfacet/PBR material using PBRT as a guide
