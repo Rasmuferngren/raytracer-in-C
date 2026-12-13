@@ -29,7 +29,7 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 - [x] Project layout
 - [x] Makefile and compilation
 - [x] Link SDL2 + window open
-- [ ] Create a gradient of colors in SDL2 window
+- [x] Create a gradient of colors in SDL2 window
 
 ### Math foundation 
 - [ ] Build a vec3 library
