@@ -33,6 +33,7 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 
 ### Math foundation 
 - [ ] Build a vec3 library
+    - [ ] Use the vec3 library to create another gradient
 - [ ] Create a ray strct
 - [ ] Create a rayat() function
 
