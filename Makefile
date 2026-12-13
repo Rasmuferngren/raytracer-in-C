@@ -1,15 +1,15 @@
 CC      := gcc
 TARGET  := build/raytracer
 
-SRC_DIR := src
 INC_DIR := include
 BUILD   := build
 
-SRCS := $(wildcard $(SRC_DIR)/*.c)
-OBJS := $(patsubst $(SRC_DIR)/%.c,$(BUILD)/%.o,$(SRCS))
-DEPS := $(OBJS:.o=.d)
+SRCS  := $(wildcard src/*.c) $(wildcard scenes/*.c)
+OBJS  := $(patsubst %.c,$(BUILD)/%.o,$(notdir $(SRCS)))
+DEPS  := $(OBJS:.o=.d)
+VPATH := src scenes
 
-CFLAGS  := -std=c11 -Wall -Wextra -O2 -I$(INC_DIR) $(shell pkg-config --cflags sdl3) -MMD -MP
+CFLAGS  := -std=c11 -Wall -Wextra -O2 -I$(INC_DIR) -Isrc -Iscenes $(shell pkg-config --cflags sdl3) -MMD -MP
 LDLIBS  := $(shell pkg-config --libs sdl3) -lm
 
 all: $(TARGET)
@@ -17,7 +17,7 @@ all: $(TARGET)
 $(TARGET): $(OBJS)
 	$(CC) $(OBJS) -o $@ $(LDLIBS)
 
-$(BUILD)/%.o: $(SRC_DIR)/%.c | $(BUILD)
+$(BUILD)/%.o: %.c | $(BUILD)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(BUILD):
