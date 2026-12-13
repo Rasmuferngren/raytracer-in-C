@@ -78,16 +78,27 @@ pipeline and graphics code languages like GLSL, just beacuse i have to talk to t
 ├── Makefile
 ├── README.md
 ├── build
+│   ├── display.d
+│   ├── display.o
+│   ├── gradient.d
+│   ├── gradient.o
+│   ├── main.d
+│   ├── main.o
+│   └── raytracer
 ├── include
-│   ├── display.h
+│   ├── config.h
 │   ├── ray.h
 │   ├── renderer.h
 │   ├── scene.h
 │   └── vec3.h
 ├── scenes
+│   ├── gradient.c
+│   └── gradient.h
 └── src
     ├── display.c
+    ├── display.h
     └── main.c
+
 
 ## Design descisions 
 
